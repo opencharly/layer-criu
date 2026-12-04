@@ -78,5 +78,4 @@ On a `target: local` or `target: vm` deploy, the runtime check runs on the venue
 - `charly.yml` — the `layer-criu` candy: the package, the installed/version checks, and the
   pre-flight.
 - `AGENTS.md` — the repo-specific rules.
-- `CHANGELOG/` — per-CalVer release history, written by `tag-on-merge` from the PR body.
-- `.github/workflows/tag-on-merge.yml` — the org CalVer tag + `CHANGELOG/` caller.
+- `.github/workflows/tag-on-merge.yml` — the org CalVer tag caller.
